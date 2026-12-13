@@ -15,3 +15,7 @@ These are three checks I use before handing work to someone else. Each fits in a
 Open a skill and use its checklist directly, or copy its folder into the skills directory your agent reads. Each file includes a sample task and a worked example. The examples use fictional data.
 
 For a first run, give the agent a disposable copy of a project and ask for a report only. Keep the original media, credentials and production accounts out of the test.
+
+## Authorship and rights
+
+Original skills and examples by [Edwin Novak](https://github.com/edwin0912-00). Publication grants no additional license to reuse, modify or redistribute this work. Existing licenses, contributor rights and third-party notices remain in effect.
